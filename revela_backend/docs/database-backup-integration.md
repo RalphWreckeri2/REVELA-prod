@@ -606,7 +606,7 @@ that production switches are off.
    for the application's direct connection. The old local `tls-preflight`
    `ValueError` is not evidence of a live TLS failure. The Docker image now
    pins Oracle APT component `mysql-9.7-lts` and package
-   `9.7.4-1debian12`; the official Oracle package index was checked for that
+   `9.7.4.1-1debian12`; the official Oracle package index was checked for that
    package. Runtime `mysqldump` version checking remains enabled. CI image
    build passed on commit `50cadc1` using the standard Linux runner and
    `docker.io/library/python:3.13-slim-bookworm`; the Dockerfile now uses that
@@ -623,7 +623,7 @@ that production switches are off.
    Build after review with the verified versions:
 
    ```powershell
-   docker build --build-arg PYTHON_BASE_IMAGE=docker.io/library/python:3.13-slim-bookworm --build-arg MYSQL_APT_COMPONENT=mysql-9.7-lts --build-arg MYSQL_CLIENT_VERSION=9.7.4-1debian12 -t revela-backend:<release-id> .
+   docker build --build-arg PYTHON_BASE_IMAGE=docker.io/library/python:3.13-slim-bookworm --build-arg MYSQL_APT_COMPONENT=mysql-9.7-lts --build-arg MYSQL_CLIENT_VERSION=9.7.4.1-1debian12 -t revela-backend:<release-id> .
    ```
 
    The read-only command used for the successful production check is:

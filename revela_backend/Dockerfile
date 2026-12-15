@@ -2,7 +2,7 @@ ARG PYTHON_BASE_IMAGE=docker.io/library/python:3.13-slim-bookworm
 FROM ${PYTHON_BASE_IMAGE}
 
 ARG MYSQL_APT_COMPONENT=mysql-9.7-lts
-ARG MYSQL_CLIENT_VERSION=9.7.4-1debian12
+ARG MYSQL_CLIENT_VERSION=9.7.4.1-1debian12
 
 # Prevent Python from writing .pyc files and buffering stdout/stderr
 ENV PYTHONDONTWRITEBYTECODE=1
